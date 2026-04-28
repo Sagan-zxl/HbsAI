@@ -17,8 +17,8 @@ services:
     environment:
       - NODE_ENV=production
       - PORT=3000
-      - DEEPSEEK_API_KEY=sk-156de9b8dd394204a12287273f225a9c
-      - OPENAI_API_KEY=sk-lwrtqhiupqqwtfoqepanxfrdpzziprqmcrcruqpjtbygcrdd
+      - DEEPSEEK_API_KEY=YOUR_DEEPSEEK_API_KEY
+      - OPENAI_API_KEY=YOUR_OPENAI_API_KEY
       - CHROMA_URL=http://chroma:8000
       - ALLOWED_ORIGINS=http://localhost:5173
       - PRIMARY_MODEL=deepseek-chat
